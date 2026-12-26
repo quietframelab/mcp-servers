@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "12 fast, browserless US/Canada regulatory, GovCon, SEC XBRL, FX/Treasury, OSV/CVE & GEO audit MCP servers hosted on Apify.",
+  "name": "io.github.quietframelab/mcp-servers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/quietframelab/mcp-servers"
+  },
+  "title": "Quietframe Labs — US & Canada Regulatory, GovCon, Finance & DevSecOps MCP Servers",
+  "version": "1.1.0"
+}
